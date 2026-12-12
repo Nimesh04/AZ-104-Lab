@@ -12,3 +12,6 @@
 | 8 | Peered VMs couldn't ping | Peering didn't exist after the rebuild, despite a stale "Connected" view | Removed my NSG rule, no change; no peering entry in the log; recreated it, 4/4 pings |
 | 9 | `apt-get update` timed out | Private subnet, no outbound method | DNS resolved, TCP 80 timed out, subnet showed Private |
 | 10 | Load balancer stopped serving | Health probe pointed at port 8080 | Backend health 0%; restoring port 80 fixed it |
+| 11 | Invoices file landed on the temporary disk | Linux device names changed after a restart, so I formatted the wrong disk | `/data` showed 14.8 GB free on a 4 GiB disk; `lsblk` with SIZE confirmed it |
+| 12 | `/data/invoices.txt` "gone" after a resize | The disk was mounted manually, with no fstab entry; the resize rebooted the VM | `df /data` showed the OS disk; the data disk's ext4 partition was intact but unmounted |
+| 13 | VM restore failed | Staging account was a FileStorage (Provisioned v2) account | Error `UserErrorBCMRestoreStorageAccountTypeNotSupported`; restore needs a Standard general-purpose v2 account with LRS or GRS |

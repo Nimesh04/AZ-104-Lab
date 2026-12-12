@@ -12,7 +12,7 @@ Each lab is written as a ticket for a fictional company, Olympus Corp. Each tick
 | [Lab 2](labs/lab-02-governance.md) | OLY-003 | 1. Identity and governance | Management groups, Azure Policy, locks, budgets | Done |
 | [Lab 3](labs/lab-03-storage.md) | OLY-004 | 2. Storage | Storage accounts, SAS, firewall, lifecycle | Done (Azure Files moves to Lab 5) |
 | [Lab 4](labs/lab-04-networking.md) | OLY-005 | 4. Virtual networking | Hub and spoke, NSGs, private DNS, load balancer | Done |
-| Lab 5 | OLY-006 | 3. Compute / 5. Monitor | VMs, backup and restore, Azure Files | Next |
+| [Lab 5](labs/lab-05-compute-backup-files.md) | OLY-006 | 3. Compute / 5. Backup / 2. Files | VMs, data disks, resize, backup, Azure Files, NAT gateway | Mostly done (restore not completed) |
 
 ## Troubleshooting log
 
