@@ -15,3 +15,9 @@
 | 11 | Invoices file landed on the temporary disk | Linux device names changed after a restart, so I formatted the wrong disk | `/data` showed 14.8 GB free on a 4 GiB disk; `lsblk` with SIZE confirmed it |
 | 12 | `/data/invoices.txt` "gone" after a resize | The disk was mounted manually, with no fstab entry; the resize rebooted the VM | `df /data` showed the OS disk; the data disk's ext4 partition was intact but unmounted |
 | 13 | VM restore failed | Staging account was a FileStorage (Provisioned v2) account | Error `UserErrorBCMRestoreStorageAccountTypeNotSupported`; restore needs a Standard general-purpose v2 account with LRS or GRS |
+| 14 | Standard S1 App Service plan "not available" | New subscription had no S1 quota in most regions | Tried other regions; S1 had quota in West US 2 |
+| 15 | ACI site wouldn't load, but the container was healthy | The browser silently upgraded `http://` to `https://`, and the app only serves HTTP on port 80 | Another browser loaded the page; container logs showed `GET / 200` |
+| 16 | Second ACI site unreachable | Exposed port 8080, but the app listens on 80 | Logs showed the app listening on 80 and no requests arriving |
+| 17 | Alert fired but no email | Action group emailed the Owner role, whose account has no mailbox | Monitor showed Fired; a real email address plus Test worked |
+| 18 | Alert fired, still no email | Alert processing rule suppressing notifications | Disabled the rule; the next NSG delete emailed me |
+| 19 | One NSG delete fired three alerts | Rule matched the Started, Accepted and Succeeded events | Three Fired alerts at the same minute; fix with Status = Succeeded |

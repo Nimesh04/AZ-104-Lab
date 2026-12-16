@@ -1,5 +1,7 @@
 # Olympus Azure Labs
 
+![AZ-104 progress: labs completed across all five exam domains](screenshots/progress%20pic.png)
+
 Hands-on Azure administration labs built while preparing for **AZ-104: Microsoft Azure Administrator**.
 
 Each lab is written as a ticket for a fictional company, Olympus Corp. Each ticket has a business scenario, a required final state, a troubleshooting exercise, and a cleanup step. The goal is to understand why things work and break, not to follow click-paths.
@@ -13,6 +15,8 @@ Each lab is written as a ticket for a fictional company, Olympus Corp. Each tick
 | [Lab 3](labs/lab-03-storage.md) | OLY-004 | 2. Storage | Storage accounts, SAS, firewall, lifecycle | Done (Azure Files moves to Lab 5) |
 | [Lab 4](labs/lab-04-networking.md) | OLY-005 | 4. Virtual networking | Hub and spoke, NSGs, private DNS, load balancer | Done |
 | [Lab 5](labs/lab-05-compute-backup-files.md) | OLY-006 | 3. Compute / 5. Backup / 2. Files | VMs, data disks, resize, backup, Azure Files, NAT gateway | Mostly done (restore not completed) |
+| [Lab 6](labs/lab-06-app-service-containers.md) | OLY-007 | 3. Compute | App Service, deployment slots, ACI, Container Apps | Done |
+| [Lab 7](labs/lab-07-monitoring.md) | OLY-008 | 5. Monitor | Diagnostic settings, KQL, metric and Activity log alerts, alert processing rules | Done |
 
 ## Troubleshooting log
 
