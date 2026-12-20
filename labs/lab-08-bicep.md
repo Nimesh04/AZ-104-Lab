@@ -23,8 +23,8 @@ Olympus Corp wants every finance storage account to come from one reviewed file,
 - `@description` is documentation, not validation. `@minLength` and `@maxLength` limit length, but no parameter decorator can enforce lowercase letters or block hyphens.
 - An exported template is a snapshot: hardcoded names and locations, every resource in the group, every property. It needs cleaning up before you can reuse it.
 
-##Final Code
-
+## Final Code
+```bash
 @description('Storage account name: 3-24 lowercase letters and numbers')
 @minLength(3)
 @maxLength(24)
@@ -68,7 +68,7 @@ resource container 'Microsoft.Storage/storageAccounts/blobServices/containers@20
 }
 
 output blobEndpoint string = sa.properties.primaryEndpoints.blob
-
+```
 
 ```bash
 az deployment group what-if -g <resource-group> -f main.bicep
