@@ -1,6 +1,6 @@
 # Olympus Azure Labs
 
-![Olympus Azure Labs: eight hands-on labs across all five AZ-104 domains](docs/az104-roadmap.svg)
+![Olympus Azure Labs: eight hands-on labs across all five AZ-104 domains](screenshots/progress_pic.png)
 
 Hands-on Azure administration labs built while preparing for **AZ-104: Microsoft Azure Administrator**.
 
