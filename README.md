@@ -1,6 +1,6 @@
 # Olympus Azure Labs
 
-![AZ-104 progress: labs completed across all five exam domains](screenshots/progress%20pic.png)
+![Olympus Azure Labs: eight hands-on labs across all five AZ-104 domains](docs/az104-roadmap.svg)
 
 Hands-on Azure administration labs built while preparing for **AZ-104: Microsoft Azure Administrator**.
 
@@ -17,6 +17,7 @@ Each lab is written as a ticket for a fictional company, Olympus Corp. Each tick
 | [Lab 5](labs/lab-05-compute-backup-files.md) | OLY-006 | 3. Compute / 5. Backup / 2. Files | VMs, data disks, resize, backup, Azure Files, NAT gateway | Mostly done (restore not completed) |
 | [Lab 6](labs/lab-06-app-service-containers.md) | OLY-007 | 3. Compute | App Service, deployment slots, ACI, Container Apps | Done |
 | [Lab 7](labs/lab-07-monitoring.md) | OLY-008 | 5. Monitor | Diagnostic settings, KQL, metric and Activity log alerts, alert processing rules | Done |
+| [Lab 8](labs/lab-08-bicep.md) | OLY-009 | 3. Compute (automation) | Bicep, what-if, deployment modes, export and decompile | Done |
 
 ## Troubleshooting log
 

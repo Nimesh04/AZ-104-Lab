@@ -21,3 +21,5 @@
 | 17 | Alert fired but no email | Action group emailed the Owner role, whose account has no mailbox | Monitor showed Fired; a real email address plus Test worked |
 | 18 | Alert fired, still no email | Alert processing rule suppressing notifications | Disabled the rule; the next NSG delete emailed me |
 | 19 | One NSG delete fired three alerts | Rule matched the Started, Accepted and Succeeded events | Three Fired alerts at the same minute; fix with Status = Succeeded |
+| 20 | Bicep deployment rejected before reaching Azure | SKU default set to `Premium_LRS`, outside the `@allowed` list | Compiler error `BCP033` pointing at the line in `main.bicep` |
+| 21 | Storage account deployment failed with an "invalid name" | Name had uppercase letters and hyphens and was 27 characters long | Preflight error `AccountNameInvalid`; added `@minLength`/`@maxLength` to catch length at validation |
